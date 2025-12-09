@@ -1,0 +1,6 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb+srv://mdrehan052006_db_user:FmHBzXwZy14Bgvva@cluster0.9yyj11m.mongodb.net/ridebooking?retryWrites=true&w=majority
+server:
+  port: 8082
